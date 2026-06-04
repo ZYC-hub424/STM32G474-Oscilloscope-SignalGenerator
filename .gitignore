@@ -1,0 +1,42 @@
+# 编译输出
+firmware/Debug/
+firmware/Release/
+*.o
+*.d
+*.hex
+*.bin
+*.elf
+*.map
+
+# IDE 文件
+firmware/.settings/
+firmware/.launches/
+firmware/*.launch
+
+# Python
+pc-interface/__pycache__/
+pc-interface/*/__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+*.swp
+*.swo
+
+# 虚拟环境
+venv/
+.venv/
+env/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.user
+*.suo
